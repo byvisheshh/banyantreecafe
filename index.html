@@ -1,0 +1,658 @@
+<!DOCTYPE html>
+<html lang="en-IN">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Banyan Tree Café · All-day café under a 150-year-old banyan · IF.BE, Ballard Estate, Mumbai</title>
+  <meta name="description" content="An all-day café in the courtyard of IF.BE, a restored 140-year-old ice factory in Ballard Estate, Fort, Mumbai. All-day breakfast, big salads, Bombay toasties, square pies, juices and smoothies, under an old banyan tree.">
+  <meta name="theme-color" content="#21382A">
+  <link rel="icon" href="assets/svg/favicon.svg" type="image/svg+xml">
+
+  <meta property="og:title" content="Banyan Tree Café · IF.BE, Ballard Estate">
+  <meta property="og:description" content="All-day breakfast, big salads and good coffee under an old banyan, inside a restored ice factory in Fort, Mumbai.">
+  <meta property="og:type" content="website">
+
+  <link rel="preload" href="assets/fonts/young-serif-latin-400-normal.woff2" as="font" type="font/woff2" crossorigin>
+  <link rel="preload" href="assets/fonts/karla-latin-400-normal.woff2" as="font" type="font/woff2" crossorigin>
+  <link rel="stylesheet" href="css/style.css">
+
+  <!-- Images: a local file in assets/img is tried first. If it isn't there,
+       the photo loads from its original web address (data-remote).
+       Run tools/download-images.py once to keep copies locally. -->
+  <script>
+    (function () {
+      document.documentElement.classList.add('js');
+      document.addEventListener('error', function (e) {
+        var img = e.target;
+        if (!img || img.tagName !== 'IMG') return;
+        var remote = img.getAttribute('data-remote');
+        if (remote && !img.hasAttribute('data-tried')) {
+          img.setAttribute('data-tried', '');
+          img.src = remote;
+          return;
+        }
+        img.classList.add('is-missing');
+        var frame = img.closest('.ph');
+        if (frame) frame.classList.add('ph--missing');
+      }, true);
+      document.addEventListener('load', function (e) {
+        if (e.target && e.target.tagName === 'IMG') e.target.classList.add('is-loaded');
+      }, true);
+    })();
+  </script>
+
+  <script type="application/ld+json">
+  {
+    "@context": "https://schema.org",
+    "@type": "CafeOrCoffeeShop",
+    "name": "Banyan Tree Café",
+    "telephone": "+91 96190 33000",
+    "servesCuisine": ["Continental", "Healthy food", "Breakfast", "Salads"],
+    "priceRange": "₹₹",
+    "address": {
+      "@type": "PostalAddress",
+      "streetAddress": "Ground Floor, IF.BE, 7/9 Calicut Street, Ballard Estate, Fort",
+      "addressLocality": "Mumbai",
+      "postalCode": "400001",
+      "addressCountry": "IN"
+    },
+    "openingHours": "Mo-Su 08:00-22:00",
+    "sameAs": ["https://www.instagram.com/banyantree_cafe/"]
+  }
+  </script>
+</head>
+
+<body>
+  <a class="skip" href="#main">Skip to content</a>
+
+  <!-- ===================== INTRO ===================== -->
+  <div class="intro" id="intro" aria-hidden="true">
+    <div class="intro__inner">
+      <div class="intro__art" id="intro-art"></div>
+      <p class="intro__word">Banyan Tree <em>Café</em></p>
+      <p class="intro__sub">IF.BE &middot; Ballard Estate &middot; Mumbai</p>
+    </div>
+    <button class="intro__skip" id="intro-skip" type="button">Skip intro <span aria-hidden="true">&rarr;</span></button>
+  </div>
+
+  <!-- ===================== TICKER ===================== -->
+  <div class="ticker" aria-label="Café highlights">
+    <div class="ticker__row">
+      <div class="ticker__track">
+        <span>Open daily 8 AM – 10 PM</span><i>✺</i>
+        <span>All-day breakfast</span><i>✺</i>
+        <span>Greens from a farm in Karjat</span><i>✺</i>
+        <span>Under a 150-year-old banyan</span><i>✺</i>
+        <span>Build your own salad bowl</span><i>✺</i>
+        <span>Calicut Street, Ballard Estate</span><i>✺</i>
+        <span aria-hidden="true">Open daily 8 AM – 10 PM</span><i>✺</i>
+        <span aria-hidden="true">All-day breakfast</span><i>✺</i>
+        <span aria-hidden="true">Greens from a farm in Karjat</span><i>✺</i>
+        <span aria-hidden="true">Under a 150-year-old banyan</span><i>✺</i>
+        <span aria-hidden="true">Build your own salad bowl</span><i>✺</i>
+        <span aria-hidden="true">Calicut Street, Ballard Estate</span><i>✺</i>
+      </div>
+    </div>
+    <div class="ticker__row ticker__row--ice" aria-hidden="true">
+      <div class="ticker__track ticker__track--rev">
+        <span>Freshly squeezed juices</span><i>✺</i>
+        <span>Bombay toasties</span><i>✺</i>
+        <span>Square pies &amp; mushy peas</span><i>✺</i>
+        <span>Inside a restored ice factory</span><i>✺</i>
+        <span>Wi-Fi for slow afternoons</span><i>✺</i>
+        <span>Freshly squeezed juices</span><i>✺</i>
+        <span>Bombay toasties</span><i>✺</i>
+        <span>Square pies &amp; mushy peas</span><i>✺</i>
+        <span>Inside a restored ice factory</span><i>✺</i>
+        <span>Wi-Fi for slow afternoons</span><i>✺</i>
+      </div>
+    </div>
+  </div>
+
+  <!-- ===================== HEADER ===================== -->
+  <header class="header" id="header">
+    <div class="header__inner wrap-wide">
+      <a class="brand" href="#top" aria-label="Banyan Tree Café, home">
+        <svg class="brand__mark" viewBox="0 0 48 48" aria-hidden="true">
+          <path class="brand__canopy" d="M5 24.5c-.3-3 1.8-5.4 4.6-5.9.6-4.4 4.6-7.4 8.8-6.8 2-3.4 6.1-4.6 9.4-3 3.5-1.4 7.6.7 8.9 4.2 4 .5 6.9 4 6.4 7.9 1.8 1.4 1.7 4.6-.4 5.6H6.9C5.9 26.1 5.1 25.4 5 24.5Z"/>
+          <path class="brand__wood" d="M22.3 26.6c.6 5.4-.6 10.4-3.2 15.6M25.9 26.6c-.2 5.7 1.1 10.8 3.8 15.6M24.1 26.8v15.3M9.6 26.8v6.6M13.9 26.8v10.6M34.4 26.8v9.8M38.6 26.8v5.4M18 26.8v4.2M30.3 26.8v3.4M8 42.4h32.2"/>
+        </svg>
+        <span class="brand__word">Banyan Tree<small>Café &middot; IF.BE</small></span>
+      </a>
+
+      <nav class="nav" aria-label="Main">
+        <a href="#story">Story</a>
+        <a href="#menu">Menu</a>
+        <a href="#gallery">Gallery</a>
+        <a href="#visit">Visit</a>
+      </nav>
+
+      <div class="header__cta">
+        <span class="status-dot" data-status-dot aria-hidden="true"></span>
+        <a class="btn btn--brick btn--sm" data-link="district" href="#visit"><span>Book a table</span></a>
+        <button class="burger" id="burger" type="button" aria-label="Open menu" aria-expanded="false" aria-controls="overlay-nav">
+          <span></span><span></span>
+        </button>
+      </div>
+    </div>
+  </header>
+
+  <!-- Mobile overlay nav -->
+  <div class="overlay-nav" id="overlay-nav" hidden>
+    <nav aria-label="Mobile">
+      <a href="#story"><small>01</small>Story</a>
+      <a href="#menu"><small>02</small>Menu</a>
+      <a href="#gallery"><small>03</small>Gallery</a>
+      <a href="#visit"><small>04</small>Visit</a>
+    </nav>
+    <div class="overlay-nav__foot">
+      <a data-link="phone" href="#">+91 96190 33000</a>
+      <a data-link="instagram" href="#" target="_blank" rel="noopener">Instagram</a>
+      <a data-link="maps" href="#" target="_blank" rel="noopener">Directions</a>
+    </div>
+  </div>
+
+  <main id="main">
+
+    <!-- ===================== HERO ===================== -->
+    <section class="hero" id="top">
+      <div class="hero__grid wrap-wide">
+        <div class="hero__copy">
+          <p class="label hero__label" data-hero="0">All-day café &middot; IF.BE, Ballard Estate</p>
+          <h1 class="hero__title" aria-label="Under the old banyan.">
+            <span class="line"><span data-hero="1">Under the</span></span>
+            <span class="line"><span data-hero="2">old <em>banyan.</em></span></span>
+          </h1>
+          <p class="hand hero__hand" data-hero="3">big salads, eggs all day &amp; strong coffee</p>
+          <p class="hero__lede" data-hero="4">
+            A café in the courtyard of a restored ice factory in Fort, Mumbai.
+            The tree was here first. We simply set the tables around it.
+          </p>
+          <div class="hero__ctas" data-hero="5">
+            <a class="btn btn--brick" href="#menu"><span>See the menu</span><svg class="btn__arrow" viewBox="0 0 20 10" aria-hidden="true"><path d="M0 5h18M14 1l4 4-4 4"/></svg></a>
+            <a class="btn btn--line" data-link="maps" href="#" target="_blank" rel="noopener"><span>Get directions</span></a>
+          </div>
+          <div class="hero__meta" data-hero="6">
+            <div class="open-pill" id="status" role="status">
+              <span class="status-dot" data-status-dot></span>
+              <span class="open-pill__text">Checking hours…</span>
+            </div>
+            <ul class="hero__ratings">
+              <li><b>4.3</b><span class="stars" aria-hidden="true">★★★★☆</span> Google</li>
+              <li><b>4.4</b><span class="stars" aria-hidden="true">★★★★☆</span> Zomato</li>
+            </ul>
+          </div>
+        </div>
+
+        <div class="hero__art" id="hero-art">
+          <div class="roots roots--hero" data-roots="9" data-seed="7" data-maxlen="120" aria-hidden="true"></div>
+
+          <figure class="hero__arch ph" data-depth="12" data-hero="7">
+            <img src="assets/img/hero-banyan.jpg"
+                 data-remote="https://akm-img-a-in.tosshub.com/lingo/hrb/images/story/202504/680b95539a67f-ifbe-banyan-tree-255942353-16x9.jpg"
+                 alt="The old banyan tree in the courtyard of IF.BE, with café tables beneath it"
+                 width="960" height="1200" decoding="async" fetchpriority="high" referrerpolicy="no-referrer">
+          </figure>
+
+          <figure class="print print--hero-a ph" data-depth="26" data-hero="8">
+            <img src="assets/img/salad-good-vibes.jpg"
+                 data-remote="https://img-cdn.thepublive.com/filters:format(webp)/hospibuz/media/post_attachments/wp-content/uploads/2022/07/Good-vibes-819x1024.jpg"
+                 alt="Good Vibes salad with avocado, rocket and radish"
+                 width="819" height="1024" decoding="async" referrerpolicy="no-referrer">
+            <figcaption class="hand">good vibes, large</figcaption>
+            <span class="tape" aria-hidden="true"></span>
+          </figure>
+
+          <figure class="print print--hero-b ph" data-depth="38" data-hero="9">
+            <img src="assets/img/rg-drink.jpg"
+                 data-remote="https://img02.restaurantguru.com/cfcf-Banyan-Tree-Cafe-Mumbai-drink.jpg"
+                 alt="A drink and a plate of food at Banyan Tree Café"
+                 width="600" height="600" decoding="async" referrerpolicy="no-referrer">
+            <span class="tape tape--r" aria-hidden="true"></span>
+          </figure>
+
+          <div class="stamp" data-depth="18" data-hero="10" aria-hidden="true">
+            <span class="stamp__top">Ice Factory</span>
+            <span class="stamp__mid">140+</span>
+            <span class="stamp__bot">Ballard Estate</span>
+          </div>
+        </div>
+      </div>
+      <a class="hero__scroll" href="#story" aria-label="Scroll to our story"><span></span></a>
+    </section>
+
+    <!-- ===================== STORY / WELCOME ===================== -->
+    <section class="story section" id="story">
+      <div class="wrap grid">
+        <div class="story__media" data-reveal>
+          <figure class="print print--story ph" data-speed="-0.06">
+            <img src="assets/img/banyan-through-ifbe.jpg"
+                 data-remote="https://img-cdn.thepublive.com/filters:format(webp)/elle-india/media/post_attachments/wp-content/uploads/2022/06/Banyan-Tree1.jpg"
+                 alt="The banyan tree seen through the doorways of IF.BE"
+                 width="1000" height="1250" loading="lazy" decoding="async" referrerpolicy="no-referrer">
+            <span class="tape" aria-hidden="true"></span>
+          </figure>
+          <figure class="print print--story-sm ph" data-speed="0.08">
+            <img src="assets/img/cafe-under-tree.jpg"
+                 data-remote="https://img-cdn.thepublive.com/filters:format(webp)/elle-india/media/post_attachments/wp-content/uploads/2022/06/Banyan-Tree-Cafe.jpg"
+                 alt="Banyan Tree Café beneath the tree"
+                 width="800" height="800" loading="lazy" decoding="async" referrerpolicy="no-referrer">
+            <span class="tape tape--r" aria-hidden="true"></span>
+          </figure>
+          <div class="fresh-stamp" aria-hidden="true">
+            <svg viewBox="0 0 140 140"><defs><path id="fs-circle" d="M70 70m-52 0a52 52 0 1 1 104 0a52 52 0 1 1-104 0"/></defs>
+              <text><textPath href="#fs-circle">fresh daily &middot; fresh daily &middot; fresh daily &middot;</textPath></text>
+            </svg>
+            <span>✺</span>
+          </div>
+        </div>
+
+        <div class="story__copy">
+          <p class="label" data-reveal>Our story</p>
+          <h2 class="h2" data-split>The tree was here first.</h2>
+          <div class="story__text" data-reveal>
+            <p>For more than a century this building on Calicut Street made ice in Mumbai's old dock quarter. A banyan grew up in its courtyard and kept going, roots over brick, long after the machines went quiet.</p>
+            <p>Architect Kamal Malik spotted the tree from the street. The restoration that became <strong>IF.BE</strong> (Ice Factory, Ballard Estate) was planned around it. Banyan Tree Café is the courtyard's kitchen. The cooling coil still shows under a glass floor at the entrance, and on cooler days tables go out under the canopy.</p>
+          </div>
+
+          <ul class="notes" data-reveal>
+            <li><b class="notes__n">~150</b><span>years: the age of our banyan</span></li>
+            <li><b class="notes__n">140+</b><span>years: the ice factory around it</span></li>
+            <li><b class="notes__n">Karjat</b><span>the farm we adopted for our greens</span></li>
+          </ul>
+
+          <a class="link-arrow" href="#visit" data-reveal>Plan a visit <svg viewBox="0 0 20 10" aria-hidden="true"><path d="M0 5h18M14 1l4 4-4 4"/></svg></a>
+        </div>
+      </div>
+    </section>
+
+    <!-- ===================== KITCHEN ===================== -->
+    <section class="kitchen section section--sand">
+      <div class="wrap-narrow kitchen__inner">
+        <p class="label" data-reveal>From the open kitchen</p>
+        <p class="kitchen__big" data-reveal>
+          Clean food, cooked properly.
+          <span class="pill-img ph"><img src="assets/img/rg-caesar.jpg" data-remote="https://img02.restaurantguru.com/c70c-Banyan-Tree-Cafe-Mumbai-caesar-salad.jpg" alt="Caesar salad" loading="lazy" referrerpolicy="no-referrer"></span>
+          Salads come medium or large, or you build your own. Eggs are on all day. The toasties lean Bombay, with bhaji, kheema and masala prawns between the bread.
+          <span class="pill-img ph"><img src="assets/img/rg-salmon.jpg" data-remote="https://img02.restaurantguru.com/c0fa-Banyan-Tree-Cafe-Mumbai-grilled-salmon.jpg" alt="Grilled salmon" loading="lazy" referrerpolicy="no-referrer"></span>
+          The mains are simple plates done well, like salmon in lemon butter or tofu with a slow herb jus.
+          <span class="pill-img ph"><img src="assets/img/rg-meals.jpg" data-remote="https://img02.restaurantguru.com/c7a5-Banyan-Tree-Cafe-Mumbai-meals.jpg" alt="A plate from the kitchen" loading="lazy" referrerpolicy="no-referrer"></span>
+        </p>
+        <p class="hand kitchen__hand" data-reveal>Greens rotate with the seasons ↓</p>
+      </div>
+    </section>
+
+    <!-- ===================== GATHER ===================== -->
+    <section class="gather section section--dark">
+      <div class="roots roots--top" data-roots="22" data-seed="11" data-maxlen="160" aria-hidden="true"></div>
+      <div class="wrap grid gather__grid">
+        <div class="gather__copy">
+          <p class="label label--light" data-reveal>Under the canopy</p>
+          <h2 class="h2" data-split>Pull up a chair. There's shade.</h2>
+          <p data-reveal>Come for a long breakfast, an afternoon of work on the Wi-Fi, or dinner with friends after a show next door at IF.BE. A large salad feeds two or three people, so order for the table.</p>
+          <div class="gather__ctas" data-reveal>
+            <a class="btn btn--sun" data-link="district" href="#visit"><span>Book a table</span><svg class="btn__arrow" viewBox="0 0 20 10" aria-hidden="true"><path d="M0 5h18M14 1l4 4-4 4"/></svg></a>
+            <a class="btn btn--line-light" data-link="phone" href="#"><span>Call the café</span></a>
+          </div>
+        </div>
+        <div class="gather__art">
+          <figure class="print print--gather-a ph" data-speed="-0.08" data-reveal>
+            <img src="assets/img/lifestyle-table.jpg"
+                 data-remote="https://img-cdn.thepublive.com/filters:format(webp)/hospibuz/media/post_attachments/wp-content/uploads/2022/07/Lifestyle-Shot-at-Banyan-Tree-Cafe-1024x819.jpg"
+                 alt="Guests at a table at Banyan Tree Café"
+                 width="1024" height="819" loading="lazy" decoding="async" referrerpolicy="no-referrer">
+            <span class="tape" aria-hidden="true"></span>
+          </figure>
+          <figure class="print print--gather-b ph" data-speed="0.1" data-reveal>
+            <img src="assets/img/cafe-space.jpg"
+                 data-remote="https://img-cdn.thepublive.com/filters:format(webp)/hospibuz/media/post_attachments/wp-content/uploads/2022/07/Banyan-Tree-Cafe-1-1024x683.jpg"
+                 alt="The café space inside the restored ice factory"
+                 width="1024" height="683" loading="lazy" decoding="async" referrerpolicy="no-referrer">
+            <figcaption class="hand">sunlight, all afternoon</figcaption>
+            <span class="tape tape--r" aria-hidden="true"></span>
+          </figure>
+        </div>
+      </div>
+    </section>
+
+    <!-- ===================== MENU ===================== -->
+    <section class="menu section" id="menu">
+      <div class="wrap">
+        <header class="menu__head">
+          <div>
+            <p class="label" data-reveal>The counter menu</p>
+            <h2 class="h2" data-split>Hugs in a bowl, and everything else.</h2>
+          </div>
+          <p class="menu__meta" data-reveal>All-day breakfast &middot; salads &middot; toasties &middot; square pies &middot; mains &middot; juices &amp; shakes &middot; desserts<br><span>Roughly ₹400–1,200 per person</span></p>
+        </header>
+
+        <div class="menu__controls" data-reveal>
+          <div class="tabs" role="tablist" aria-label="Menu categories" id="menu-tabs">
+            <button role="tab" aria-selected="true" data-cat="all">All</button>
+            <span class="tabs__ink" aria-hidden="true"></span>
+          </div>
+          <div class="menu__filters">
+            <label class="search">
+              <svg viewBox="0 0 20 20" aria-hidden="true"><circle cx="8.5" cy="8.5" r="6"/><path d="M13 13l5 5"/></svg>
+              <span class="sr">Search the menu</span>
+              <input type="search" id="menu-search" placeholder="Search: salmon, pancakes…" autocomplete="off">
+            </label>
+            <label class="toggle">
+              <input type="checkbox" id="menu-veg">
+              <span class="toggle__ui" aria-hidden="true"></span>
+              <span class="toggle__txt"><i class="diet diet--veg" aria-hidden="true"></i>Veg only</span>
+            </label>
+          </div>
+        </div>
+
+        <article class="featured" id="menu-featured" data-reveal></article>
+
+        <div class="menu__list" id="menu-list" aria-live="polite"></div>
+
+        <footer class="menu__foot" data-reveal>
+          <p class="menu__legend">
+            <span><i class="diet diet--veg"></i>Veg</span>
+            <span><i class="diet diet--egg"></i>Contains egg</span>
+            <span><i class="diet diet--nonveg"></i>Non-veg</span>
+            <span><b class="tag tag--fav">★</b>House favourite</span>
+          </p>
+          <p class="menu__note">Today's specials and prices are on the counter, and on <a data-link="swiggy" href="#" target="_blank" rel="noopener">Swiggy</a> for delivery. Tell us about allergies; we're happy to adapt most plates.</p>
+          <p class="hand menu__hungry">already hungry? <a data-link="maps" href="#" target="_blank" rel="noopener">come over →</a></p>
+        </footer>
+      </div>
+    </section>
+
+    <!-- ===================== GALLERY ===================== -->
+    <section class="gallery section section--sand" id="gallery">
+      <div class="wrap">
+        <header class="gallery__head">
+          <div>
+            <p class="label" data-reveal>Photo album</p>
+            <h2 class="h2" data-split>Light, brick &amp; leaves.</h2>
+          </div>
+          <div class="chips" role="group" aria-label="Filter photos" id="gallery-filters" data-reveal>
+            <button class="chip is-on" data-filter="all" aria-pressed="true">All photos</button>
+            <button class="chip" data-filter="courtyard" aria-pressed="false">The courtyard</button>
+            <button class="chip" data-filter="factory" aria-pressed="false">The factory</button>
+            <button class="chip" data-filter="plate" aria-pressed="false">On the plate</button>
+          </div>
+        </header>
+
+        <div class="album" id="album">
+          <figure class="album__item album__item--tall ph" data-cat="courtyard" data-cursor="view">
+            <button class="album__btn" type="button" aria-label="View photo: Under the canopy">
+              <img src="assets/img/cafe-feature.jpg" data-remote="https://img-cdn.publive.online/fit-in/1280x720/filters:format(webp)/elle-india/media/post_attachments/wp-content/uploads/2022/06/feature-66.jpg" alt="Banyan Tree Café under the canopy" loading="lazy" decoding="async" referrerpolicy="no-referrer">
+            </button>
+            <figcaption><span class="label">The courtyard</span><em>Under the canopy</em></figcaption>
+          </figure>
+          <figure class="album__item ph" data-cat="factory" data-cursor="view">
+            <button class="album__btn" type="button" aria-label="View photo: The way in, from Calicut Street">
+              <img src="assets/img/ifbe-entrance.jpg" data-remote="https://akm-img-a-in.tosshub.com/lingo/styles/medium_crop_simple/public/images/story/202504/entrance1.jpg" alt="The entrance to IF.BE" loading="lazy" decoding="async" referrerpolicy="no-referrer">
+            </button>
+            <figcaption><span class="label">The factory</span><em>The way in, from Calicut Street</em></figcaption>
+          </figure>
+          <figure class="album__item ph" data-cat="plate" data-cursor="view">
+            <button class="album__btn" type="button" aria-label="View photo: Salmon Says">
+              <img src="assets/img/rg-salmon-2.jpg" data-remote="https://img02.restaurantguru.com/c0d7-Banyan-Tree-Cafe-grilled-salmon.jpg" alt="Grilled salmon at Banyan Tree Café" loading="lazy" decoding="async" referrerpolicy="no-referrer">
+            </button>
+            <figcaption><span class="label">On the plate</span><em>Salmon Says</em></figcaption>
+          </figure>
+          <figure class="album__item album__item--wide ph" data-cat="factory" data-cursor="view">
+            <button class="album__btn" type="button" aria-label="View photo: The Ice Factory hall">
+              <img src="assets/img/ice-factory-hall.jpg" data-remote="https://akm-img-a-in.tosshub.com/lingo/styles/medium_crop_simple/public/images/story/202504/ice_factory3.jpg?h=6028cd7e" alt="The Ice Factory hall at IF.BE" loading="lazy" decoding="async" referrerpolicy="no-referrer">
+            </button>
+            <figcaption><span class="label">The factory</span><em>The Ice Factory hall at IF.BE</em></figcaption>
+          </figure>
+          <figure class="album__item ph" data-cat="plate" data-cursor="view">
+            <button class="album__btn" type="button" aria-label="View photo: Morning at the café">
+              <img src="assets/img/nine-am.jpg" data-remote="https://img-cdn.thepublive.com/filters:format(webp)/hospibuz/media/post_attachments/wp-content/uploads/2022/07/9-AM-819x1024.jpg" alt="Morning at Banyan Tree Café" loading="lazy" decoding="async" referrerpolicy="no-referrer">
+            </button>
+            <figcaption><span class="label">On the plate</span><em>Morning at the café</em></figcaption>
+          </figure>
+          <figure class="album__item album__item--tall ph" data-cat="factory" data-cursor="view">
+            <button class="album__btn" type="button" aria-label="View photo: Brick, beams and light">
+              <img src="assets/img/rg-design.jpg" data-remote="https://img02.restaurantguru.com/c740-Banyan-Tree-Cafe-Mumbai-design.jpg" alt="Inside Banyan Tree Café" loading="lazy" decoding="async" referrerpolicy="no-referrer">
+            </button>
+            <figcaption><span class="label">The factory</span><em>Brick, beams &amp; light</em></figcaption>
+          </figure>
+          <figure class="album__item ph" data-cat="courtyard" data-cursor="view">
+            <button class="album__btn" type="button" aria-label="View photo: Long lunches">
+              <img src="assets/img/lifestyle-2.jpg" data-remote="https://img-cdn.publive.online/fit-in/1280x960/filters:format(webp)/hospibuz/media/post_attachments/wp-content/uploads/2022/07/Lifestyle-Shot-at-Banyan-Tree-Cafe-2.jpg" alt="Guests at Banyan Tree Café" loading="lazy" decoding="async" referrerpolicy="no-referrer">
+            </button>
+            <figcaption><span class="label">The courtyard</span><em>Long lunches</em></figcaption>
+          </figure>
+          <figure class="album__item ph" data-cat="plate" data-cursor="view">
+            <button class="album__btn" type="button" aria-label="View photo: Escargots">
+              <img src="assets/img/rg-escargots.jpg" data-remote="https://img02.restaurantguru.com/cdf7-Banyan-Tree-Cafe-Mumbai-food.jpg" alt="Escargots at Banyan Tree Café" loading="lazy" decoding="async" referrerpolicy="no-referrer">
+            </button>
+            <figcaption><span class="label">On the plate</span><em>Escargots</em></figcaption>
+          </figure>
+          <figure class="album__item ph" data-cat="factory" data-cursor="view">
+            <button class="album__btn" type="button" aria-label="View photo: The café room">
+              <img src="assets/img/rg-interior.jpg" data-remote="https://img02.restaurantguru.com/ccd7-Banyan-Tree-Cafe-Mumbai-interior.jpg" alt="The interior of Banyan Tree Café" loading="lazy" decoding="async" referrerpolicy="no-referrer">
+            </button>
+            <figcaption><span class="label">The factory</span><em>The café room</em></figcaption>
+          </figure>
+          <figure class="album__item album__item--wide ph" data-cat="courtyard" data-cursor="view">
+            <button class="album__btn" type="button" aria-label="View photo: Around the café">
+              <img src="assets/img/zomato-5.jpg" data-remote="https://b.zmtcdn.com/data/pictures/2/20243932/1ae266d7803df917574560c52f442300_featured_v3.jpg" alt="Banyan Tree Café" loading="lazy" decoding="async" referrerpolicy="no-referrer">
+            </button>
+            <figcaption><span class="label">The courtyard</span><em>Around the café</em></figcaption>
+          </figure>
+          <figure class="album__item ph" data-cat="plate" data-cursor="view">
+            <button class="album__btn" type="button" aria-label="View photo: From the kitchen">
+              <img src="assets/img/rg-dishes.jpg" data-remote="https://img02.restaurantguru.com/c0a9-Banyan-Tree-Cafe-Mumbai-dishes.jpg" alt="Dishes at Banyan Tree Café" loading="lazy" decoding="async" referrerpolicy="no-referrer">
+            </button>
+            <figcaption><span class="label">On the plate</span><em>From the kitchen</em></figcaption>
+          </figure>
+          <figure class="album__item ph" data-cat="factory" data-cursor="view">
+            <button class="album__btn" type="button" aria-label="View photo: Tables for two">
+              <img src="assets/img/rg-tables.jpg" data-remote="https://img02.restaurantguru.com/cc0a-Banyan-Tree-Cafe-interior.jpg" alt="Tables at Banyan Tree Café" loading="lazy" decoding="async" referrerpolicy="no-referrer">
+            </button>
+            <figcaption><span class="label">The factory</span><em>Tables for two</em></figcaption>
+          </figure>
+          <figure class="album__item album__item--wide ph" data-cat="plate" data-cursor="view">
+            <button class="album__btn" type="button" aria-label="View photo: On the table">
+              <img src="assets/img/rg-food.jpg" data-remote="https://img02.restaurantguru.com/c77a-Banyan-Tree-Cafe-food.jpg" alt="Food at Banyan Tree Café" loading="lazy" decoding="async" referrerpolicy="no-referrer">
+            </button>
+            <figcaption><span class="label">On the plate</span><em>On the table</em></figcaption>
+          </figure>
+          <figure class="album__item album__item--wide ph" data-cat="courtyard" data-cursor="view">
+            <button class="album__btn" type="button" aria-label="View photo: Inside the old factory">
+              <img src="assets/img/rg-design-2023.jpg" data-remote="https://img.restaurantguru.com/w550/h367/re9f-Banyan-Tree-Cafe-design-2023-12.jpg" alt="Banyan Tree Café interior" loading="lazy" decoding="async" referrerpolicy="no-referrer">
+            </button>
+            <figcaption><span class="label">The courtyard</span><em>Inside the old factory</em></figcaption>
+          </figure>
+        </div>
+      </div>
+    </section>
+
+    <!-- ===================== INSTAGRAM WALL ===================== -->
+    <section class="wall section" id="instagram">
+      <div class="wall__brick" aria-hidden="true"></div>
+      <div class="wrap-wide wall__inner">
+        <a class="wall__post wall__post--1 ph" data-link="instagram" href="#" target="_blank" rel="noopener" data-depth-scroll="-40">
+          <img src="assets/img/zomato-1.jpg" data-remote="https://b.zmtcdn.com/data/pictures/2/20243932/269d643ed21bdeebc8f66f470fa63ff8.jpg" alt="Banyan Tree Café on Instagram" loading="lazy" referrerpolicy="no-referrer">
+          <span class="tape" aria-hidden="true"></span>
+        </a>
+        <a class="wall__post wall__post--2 ph" data-link="instagram" href="#" target="_blank" rel="noopener" data-depth-scroll="30">
+          <img src="assets/img/zomato-2.jpg" data-remote="https://b.zmtcdn.com/data/pictures/2/20243932/732061e06d91f8495ed5c51c277a5d46.jpg" alt="Banyan Tree Café on Instagram" loading="lazy" referrerpolicy="no-referrer">
+          <span class="tape tape--r" aria-hidden="true"></span>
+        </a>
+
+        <div class="wall__card" data-reveal>
+          <p class="label">On Instagram</p>
+          <h2 class="h2 h2--sm">Seen under the banyan.</h2>
+          <p>Specials, new salads, and whatever's on next door at IF.BE.</p>
+          <a class="btn btn--brick" data-link="instagram" href="#" target="_blank" rel="noopener"><span data-text="instagramHandle">@banyantree_cafe</span><svg class="btn__arrow" viewBox="0 0 20 10" aria-hidden="true"><path d="M0 5h18M14 1l4 4-4 4"/></svg></a>
+        </div>
+
+        <a class="wall__post wall__post--3 ph" data-link="instagram" href="#" target="_blank" rel="noopener" data-depth-scroll="-24">
+          <img src="assets/img/zomato-3.jpg" data-remote="https://b.zmtcdn.com/data/pictures/2/20243932/899f38c4ef97b9b927f59308d3e57896.jpg" alt="Banyan Tree Café on Instagram" loading="lazy" referrerpolicy="no-referrer">
+          <span class="tape" aria-hidden="true"></span>
+        </a>
+        <a class="wall__post wall__post--4 ph" data-link="instagram" href="#" target="_blank" rel="noopener" data-depth-scroll="44">
+          <img src="assets/img/zomato-4.jpg" data-remote="https://b.zmtcdn.com/data/pictures/2/20243932/cd01df06127e392b7c947aa52a54e135.jpeg" alt="Banyan Tree Café on Instagram" loading="lazy" referrerpolicy="no-referrer">
+          <span class="tape tape--r" aria-hidden="true"></span>
+        </a>
+      </div>
+    </section>
+
+    <!-- ===================== PRESS & RATINGS ===================== -->
+    <section class="press section">
+      <div class="wrap">
+        <div class="press__grid">
+          <div class="press__scores" data-reveal>
+            <p class="label">Rated by our guests</p>
+            <div class="score"><b data-count="4.3">4.3</b><div><span class="stars">★★★★<i>★</i></span><small>Google &middot; 1.6K+ ratings</small></div></div>
+            <div class="score"><b data-count="4.4">4.4</b><div><span class="stars">★★★★<i>★</i></span><small>Zomato / District &middot; 2.5K+ ratings</small></div></div>
+          </div>
+          <ul class="press__quotes">
+            <li data-reveal><q>flooded with sunlight and an easy vibe</q><cite>Harper's Bazaar India</cite></li>
+            <li data-reveal><q>the ideal spot to escape from the hustle and bustle of the city</q><cite>ELLE India</cite></li>
+            <li data-reveal><q>enticing healthy and comfort food options</q><cite>Free Press Journal</cite></li>
+            <li data-reveal><q>comes with a side of art and design</q><cite>Zee Zest</cite></li>
+          </ul>
+        </div>
+      </div>
+    </section>
+
+    <!-- ===================== SIGN-OFF ===================== -->
+    <section class="signoff">
+      <figure class="signoff__bg ph" aria-hidden="true">
+        <img src="assets/img/banyan-courtyard.jpg" data-remote="https://media.assettype.com/freepressjournal/2022-10/f1fea89d-34ef-4630-b27b-034d7a1356b7/Anchor__banyan_tree.jpg?width=1600" alt="" loading="lazy" referrerpolicy="no-referrer" data-speed="0.12">
+      </figure>
+      <div class="wrap signoff__inner">
+        <p class="hand" data-reveal>see you soon</p>
+        <h2 class="signoff__title" data-split>Stay a while. The tree isn't going anywhere.</h2>
+        <div class="signoff__ctas" data-reveal>
+          <a class="btn btn--sun" data-link="maps" href="#" target="_blank" rel="noopener"><span>Get directions</span><svg class="btn__arrow" viewBox="0 0 20 10" aria-hidden="true"><path d="M0 5h18M14 1l4 4-4 4"/></svg></a>
+          <a class="btn btn--line-light" href="#menu"><span>See the menu</span></a>
+        </div>
+      </div>
+    </section>
+
+    <!-- ===================== VISIT / CONTACT ===================== -->
+    <section class="visit section" id="visit">
+      <div class="wrap grid visit__grid">
+        <div class="visit__info">
+          <p class="label" data-reveal>Visit</p>
+          <h2 class="h2" data-split>Come find the tree.</h2>
+          <p class="visit__lede" data-reveal>Walk in from Calicut Street, cross the glass floor, and the banyan is right in front of you. The café room is to your right.</p>
+
+          <div class="visit__cols" data-reveal>
+            <div>
+              <h3 class="label">Address</h3>
+              <address data-address>Ground Floor, IF.BE<br>7/9 Calicut Street, Ballard Estate<br>Fort, Mumbai 400001</address>
+              <a class="link-arrow" data-link="maps" href="#" target="_blank" rel="noopener">Open in Maps <svg viewBox="0 0 20 10" aria-hidden="true"><path d="M0 5h18M14 1l4 4-4 4"/></svg></a>
+            </div>
+            <div>
+              <h3 class="label">Reservations</h3>
+              <p><a class="visit__phone" data-link="phone" href="#">+91 96190 33000</a></p>
+              <p class="small">Or book on <a data-link="district" href="#" target="_blank" rel="noopener">District</a></p>
+            </div>
+          </div>
+
+          <div class="hours" data-reveal>
+            <h3 class="label">Opening hours</h3>
+            <table class="hours__table" id="hours-table"><tbody></tbody></table>
+          </div>
+
+          <div class="map ph" data-reveal>
+            <iframe title="Map to Banyan Tree Café" data-map loading="lazy" referrerpolicy="no-referrer-when-downgrade"></iframe>
+          </div>
+        </div>
+
+        <div class="visit__form" data-reveal>
+          <form class="form" id="contact-form" novalidate>
+            <h3 class="h3">Write to us</h3>
+            <p class="form__intro">Planning a birthday brunch, a team lunch or something bigger? Or just want to say hello? We read everything.</p>
+
+            <fieldset class="form__reasons">
+              <legend class="sr">What is this about?</legend>
+              <label><input type="radio" name="reason" value="Table booking" checked><span>Table booking</span></label>
+              <label><input type="radio" name="reason" value="Private event"><span>Private event</span></label>
+              <label><input type="radio" name="reason" value="Just saying hi"><span>Just saying hi</span></label>
+            </fieldset>
+
+            <div class="field">
+              <input id="f-name" name="name" type="text" required autocomplete="name" placeholder=" ">
+              <label for="f-name">Your name</label>
+            </div>
+            <div class="field">
+              <input id="f-email" name="email" type="email" required autocomplete="email" placeholder=" ">
+              <label for="f-email">Email</label>
+            </div>
+            <div class="field">
+              <textarea id="f-msg" name="message" rows="4" required placeholder=" "></textarea>
+              <label for="f-msg">Message</label>
+            </div>
+            <button class="btn btn--brick btn--block" type="submit"><span>Send message</span><svg class="btn__arrow" viewBox="0 0 20 10" aria-hidden="true"><path d="M0 5h18M14 1l4 4-4 4"/></svg></button>
+            <p class="form__status" id="form-status" role="status"></p>
+          </form>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <!-- ===================== DIVIDER + FOOTER ===================== -->
+  <div class="divider" data-banyan aria-hidden="true"></div>
+
+  <footer class="footer">
+    <div class="wrap-wide">
+      <p class="footer__word" aria-hidden="true">Banyan Tree <em>Café</em></p>
+      <div class="footer__grid">
+        <div>
+          <p class="footer__line">All-day café in the courtyard of IF.BE, a restored ice factory in Ballard Estate.</p>
+        </div>
+        <div>
+          <h3 class="label label--light">Visit</h3>
+          <address data-address>Ground Floor, IF.BE<br>7/9 Calicut Street, Ballard Estate<br>Fort, Mumbai 400001</address>
+          <p><a data-link="phone" href="#">+91 96190 33000</a></p>
+        </div>
+        <div>
+          <h3 class="label label--light">Hours</h3>
+          <p id="footer-hours">Daily, 8:00 AM – 10:00 PM</p>
+        </div>
+        <div>
+          <h3 class="label label--light">Elsewhere</h3>
+          <ul class="footer__links">
+            <li><a data-link="instagram" href="#" target="_blank" rel="noopener">Instagram</a></li>
+            <li><a data-link="district" href="#" target="_blank" rel="noopener">District (book)</a></li>
+            <li><a data-link="swiggy" href="#" target="_blank" rel="noopener">Swiggy (order)</a></li>
+            <li><a data-link="maps" href="#" target="_blank" rel="noopener">Google Maps</a></li>
+          </ul>
+        </div>
+      </div>
+      <div class="footer__bar">
+        <p>&copy; <span data-year>2026</span> Banyan Tree Café &middot; IF.BE, Ballard Estate, Mumbai</p>
+        <nav aria-label="Footer">
+          <a href="#story">Story</a><a href="#menu">Menu</a><a href="#gallery">Gallery</a><a href="#visit">Visit</a>
+        </nav>
+      </div>
+    </div>
+  </footer>
+
+  <!-- Scroll to top -->
+  <a class="totop" id="totop" href="#top" aria-label="Back to top">
+    <svg viewBox="0 0 52 52" aria-hidden="true"><circle class="totop__track" cx="26" cy="26" r="23"/><circle class="totop__ring" cx="26" cy="26" r="23"/><path class="totop__arrow" d="M26 33V19M20 25l6-6 6 6"/></svg>
+  </a>
+
+  <!-- Lightbox -->
+  <div class="lightbox" id="lightbox" role="dialog" aria-modal="true" aria-label="Photo viewer" hidden>
+    <button class="lightbox__close" type="button" aria-label="Close">&times;</button>
+    <button class="lightbox__nav lightbox__nav--prev" type="button" aria-label="Previous photo">&larr;</button>
+    <figure class="lightbox__fig">
+      <img alt="">
+      <figcaption></figcaption>
+    </figure>
+    <button class="lightbox__nav lightbox__nav--next" type="button" aria-label="Next photo">&rarr;</button>
+  </div>
+
+  <div class="cursor" id="cursor" aria-hidden="true"><span>View</span></div>
+
+  <script src="js/config.js"></script>
+  <script src="js/menu-data.js"></script>
+  <script src="js/main.js"></script>
+</body>
+</html>
